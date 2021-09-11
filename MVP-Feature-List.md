@@ -24,4 +24,15 @@ plays and kicks from past games.
 - Logged in users **can** create albums to partition a desired group of photos. 
 - Logged in users **can** edit or delete their respective albums, as well as delete images within a given album.
 
-Bonus  
+
+# Bonus
+
+## a. Favorites
+- Logged in users **can** favorite images
+- Logged in users **can** favorite albums
+- Logged in users **can** favorite comments
+
+## b. Followers
+- Logged in users can follow other users. 
+- Logged in users can view their respective followers on their profile page. 
+- All users can view a users followers on their profile page. 
