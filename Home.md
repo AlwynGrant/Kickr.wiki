@@ -5,7 +5,7 @@
 Kickr is a clone of Flickr, intended for soccer fans and players to share photo's of their favorite plays or moments.
 
 
-## [Feature List](https://placeholder)
+## [Feature List](https://github.com/AlwynGrant/Kickr/wiki/MVP-Feature-List)
 A comprehensive list of features Kickr currently has to offer. As well as bonus feature(s) to implement in the near future. 
 
 ## [Schema](https://github.com/AlwynGrant/Kickr/wiki/Schema)
